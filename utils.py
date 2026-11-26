@@ -54,3 +54,9 @@ def weather_by_coords(lat, lon):
         "temp": data["current"]["temperature_2m"],
         "temp_unit": data["current_units"]["temperature_2m"]
     }
+
+def get_first_arg(message_text):
+    parts = message_text.split(" ", maxsplit=1)
+    if len(parts) < 2:
+        return
+    return parts[1]
